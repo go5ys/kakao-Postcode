@@ -9,7 +9,7 @@
       content="width=device-width,height=device-height,initial-scale=1.0"
     />
   </head>
-  <body onload="execDaumPostcode()">
+  <body>
     <div
       id="layer"
       style="display:block; position:absolute; overflow:hidden; z-index:1; -webkit-overflow-scrolling:touch; "
@@ -22,7 +22,8 @@
             // 예제를 참고하여 다양한 활용법을 확인해 보세요.
           window.webkit.messageHandlers.callBackHandler.postMessage(data);
         }
-    }).open();
+    }).embed(document.getElementById('layer'));
+    </script>
 </script>
   </body>
 </html>
